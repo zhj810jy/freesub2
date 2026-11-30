@@ -16,6 +16,16 @@ proxies:
   skip-cert-verify: true
 - name: 🇮🇷 IR 02 - hx
   type: vmess
+  server: ir.wbzo.ir
+  port: 2030
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇮🇷 IR 03 - hx
+  type: vmess
   server: Ir.wbzo.ir
   port: 2030
   uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
@@ -31,6 +41,7 @@ proxy-groups:
   - AUTO
   - 🇮🇷 IR 01 - hx
   - 🇮🇷 IR 02 - hx
+  - 🇮🇷 IR 03 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -38,5 +49,6 @@ proxy-groups:
   proxies:
   - 🇮🇷 IR 01 - hx
   - 🇮🇷 IR 02 - hx
+  - 🇮🇷 IR 03 - hx
 rules:
 - MATCH,PROXIES

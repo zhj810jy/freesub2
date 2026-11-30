@@ -1,0 +1,114 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇧🇬 BG 01 - hx
+  type: vless
+  server: 213.183.53.49
+  port: 8465
+  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: packs.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: 213.183.53.49
+- name: 🇧🇬 BG 02 - hx
+  type: vless
+  server: 213.183.53.49
+  port: 8465
+  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: packs.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: 213.183.53.49
+- name: 🇧🇬 BG 03 - hx
+  type: vless
+  server: 213.183.53.49
+  port: 8465
+  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: packs.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: 213.183.53.49
+- name: 🇧🇬 BG 04 - hx
+  type: vless
+  server: 213.183.53.49
+  port: 8465
+  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: packs.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: 213.183.53.49
+- name: 🇧🇬 BG 05 - hx
+  type: vless
+  server: 213.183.53.49
+  port: 8465
+  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: packs.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: 213.183.53.49
+- name: 🇧🇬 BG 06 - hx
+  type: vless
+  server: 213.183.53.49
+  port: 8465
+  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: packs.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: packs.plumstatic.com
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇧🇬 BG 01 - hx
+  - 🇧🇬 BG 02 - hx
+  - 🇧🇬 BG 03 - hx
+  - 🇧🇬 BG 04 - hx
+  - 🇧🇬 BG 05 - hx
+  - 🇧🇬 BG 06 - hx
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇧🇬 BG 01 - hx
+  - 🇧🇬 BG 02 - hx
+  - 🇧🇬 BG 03 - hx
+  - 🇧🇬 BG 04 - hx
+  - 🇧🇬 BG 05 - hx
+  - 🇧🇬 BG 06 - hx
+rules:
+- MATCH,PROXIES
