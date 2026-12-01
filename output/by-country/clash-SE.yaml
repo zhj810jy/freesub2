@@ -27,158 +27,32 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇪 SE 03 - hx
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 04 - hx
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 05 - hx
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 06 - hx
   type: ss
   server: 138.199.55.243
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 07 - hx
-  type: vmess
-  server: 138.199.55.230
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇸🇪 SE 04 - hx
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 08 - hx
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 09 - hx
-  type: vmess
-  server: 138.199.55.230
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 10 - hx
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 11 - hx
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 12 - hx
-  type: vmess
-  server: leviko-se3307.shopingggg.ir
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 13 - hx
+- name: 🇸🇪 SE 05 - hx
   type: vless
-  server: ws.dhafhdtjdti.site
-  port: 2053
-  uuid: 9f749472-c636-4c5a-af51-7f8feefaac81
+  server: 5.178.109.174
+  port: 14430
+  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ws.dhafhdtjdti.site
   network: ws
   ws-opts:
-    path: /
+    path: /vless
     headers:
-      Host: ws.dhafhdtjdti.site
-- name: 🇸🇪 SE 14 - hx
-  type: vmess
-  server: 138.199.55.230
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 15 - hx
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 16 - hx
-  type: vmess
-  server: 138.199.55.230
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+      Host: 5.178.109.174
 proxy-groups:
 - name: PROXIES
   type: select
@@ -189,17 +63,6 @@ proxy-groups:
   - 🇸🇪 SE 03 - hx
   - 🇸🇪 SE 04 - hx
   - 🇸🇪 SE 05 - hx
-  - 🇸🇪 SE 06 - hx
-  - 🇸🇪 SE 07 - hx
-  - 🇸🇪 SE 08 - hx
-  - 🇸🇪 SE 09 - hx
-  - 🇸🇪 SE 10 - hx
-  - 🇸🇪 SE 11 - hx
-  - 🇸🇪 SE 12 - hx
-  - 🇸🇪 SE 13 - hx
-  - 🇸🇪 SE 14 - hx
-  - 🇸🇪 SE 15 - hx
-  - 🇸🇪 SE 16 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -210,16 +73,5 @@ proxy-groups:
   - 🇸🇪 SE 03 - hx
   - 🇸🇪 SE 04 - hx
   - 🇸🇪 SE 05 - hx
-  - 🇸🇪 SE 06 - hx
-  - 🇸🇪 SE 07 - hx
-  - 🇸🇪 SE 08 - hx
-  - 🇸🇪 SE 09 - hx
-  - 🇸🇪 SE 10 - hx
-  - 🇸🇪 SE 11 - hx
-  - 🇸🇪 SE 12 - hx
-  - 🇸🇪 SE 13 - hx
-  - 🇸🇪 SE 14 - hx
-  - 🇸🇪 SE 15 - hx
-  - 🇸🇪 SE 16 - hx
 rules:
 - MATCH,PROXIES
