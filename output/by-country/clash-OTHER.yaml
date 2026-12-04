@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - hx
   type: vless
-  server: 104.18.153.10
+  server: 104.16.10.72
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -20,7 +20,7 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - hx
   type: vless
-  server: 172.64.190.13
+  server: 104.21.33.59
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -34,18 +34,59 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 03 - hx
   type: vless
-  server: 188.114.97.1
+  server: 188.114.99.137
+  port: 80
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
+- name: 🌐 其他地区 (Other) 04 - hx
+  type: vless
+  server: 172.64.155.209
   port: 443
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: orc.a56.me
+  servername: sinavm2.soft10.ir
   network: ws
   ws-opts:
-    path: /cdnws
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
-      Host: orc.a56.me
+      Host: sinavm2.soft10.ir
+- name: 🌐 其他地区 (Other) 05 - hx
+  type: vless
+  server: 104.24.31.89
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 06 - hx
+  type: vless
+  server: 104.18.32.47
+  port: 443
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: sinavm2.soft10.ir
+  network: ws
+  ws-opts:
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    headers:
+      Host: sinavm2.soft10.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -54,6 +95,9 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - hx
   - 🌐 其他地区 (Other) 02 - hx
   - 🌐 其他地区 (Other) 03 - hx
+  - 🌐 其他地区 (Other) 04 - hx
+  - 🌐 其他地区 (Other) 05 - hx
+  - 🌐 其他地区 (Other) 06 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +106,8 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - hx
   - 🌐 其他地区 (Other) 02 - hx
   - 🌐 其他地区 (Other) 03 - hx
+  - 🌐 其他地区 (Other) 04 - hx
+  - 🌐 其他地区 (Other) 05 - hx
+  - 🌐 其他地区 (Other) 06 - hx
 rules:
 - MATCH,PROXIES
