@@ -5,38 +5,36 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - hx
-  type: vmess
-  server: jp032006.ssgreen.org
+  type: vless
+  server: 104.16.10.72
   port: 443
-  uuid: d774e1a6-a606-4ca8-a9f5-ce311bb236e5
-  alterId: 0
-  cipher: auto
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /wes
+    path: /tyxyws
     headers:
-      Host: ''
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - hx
   type: vless
-  server: 172.64.155.209
+  server: 188.114.97.1
   port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: sinavm2.soft10.ir
+  servername: orc.a56.me
   network: ws
   ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    path: /cdnws
     headers:
-      Host: sinavm2.soft10.ir
+      Host: orc.a56.me
 - name: 🌐 其他地区 (Other) 03 - hx
   type: vless
-  server: 104.21.219.160
+  server: 162.159.254.3
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -50,75 +48,46 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 04 - hx
   type: vless
-  server: chatgpt.com
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: sinavm2.soft10.ir
-  network: ws
-  ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
-    headers:
-      Host: sinavm2.soft10.ir
-- name: 🌐 其他地区 (Other) 05 - hx
-  type: vmess
-  server: US032014.ssgreen.org
-  port: 443
-  uuid: 88181a86-1e7d-4103-92f1-7cf459227712
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: US032014.ssgreen.org
-  network: ws
-  ws-opts:
-    path: /wes
-    headers:
-      Host: US032014.ssgreen.org
-- name: 🌐 其他地区 (Other) 06 - hx
-  type: vless
-  server: 104.16.10.2
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 07 - hx
-  type: vless
-  server: 104.16.149.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  server: 104.17.0.1
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: /rain1226
     headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 08 - hx
+      Host: eu02.123450908.xyz
+- name: 🌐 其他地区 (Other) 05 - hx
   type: vless
-  server: 104.18.32.47
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  server: 104.21.0.1
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🌐 其他地区 (Other) 06 - hx
+  type: vmess
+  server: 172.67.161.144
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: sinavm2.soft10.ir
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    path: /lMnsZUN4/
     headers:
-      Host: sinavm2.soft10.ir
+      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -130,8 +99,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - hx
   - 🌐 其他地区 (Other) 05 - hx
   - 🌐 其他地区 (Other) 06 - hx
-  - 🌐 其他地区 (Other) 07 - hx
-  - 🌐 其他地区 (Other) 08 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -143,7 +110,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - hx
   - 🌐 其他地区 (Other) 05 - hx
   - 🌐 其他地区 (Other) 06 - hx
-  - 🌐 其他地区 (Other) 07 - hx
-  - 🌐 其他地区 (Other) 08 - hx
 rules:
 - MATCH,PROXIES

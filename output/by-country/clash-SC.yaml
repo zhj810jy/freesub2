@@ -24,6 +24,42 @@ proxies:
   servername: 45.145.56.78
 - name: 🇸🇨 SC 03 - hx
   type: vless
+  server: 45.145.56.87
+  port: 443
+  uuid: 6ff8a124-831e-457f-b63b-1a87f82fe2cf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de.omgcloud.ru
+- name: 🇸🇨 SC 04 - hx
+  type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
+- name: 🇸🇨 SC 05 - hx
+  type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
+- name: 🇸🇨 SC 06 - hx
+  type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
+- name: 🇸🇨 SC 07 - hx
+  type: vless
   server: 45.145.56.134
   port: 443
   uuid: 881ae950-6a86-491e-aa90-7087d243637c
@@ -39,6 +75,10 @@ proxy-groups:
   - 🇸🇨 SC 01 - hx
   - 🇸🇨 SC 02 - hx
   - 🇸🇨 SC 03 - hx
+  - 🇸🇨 SC 04 - hx
+  - 🇸🇨 SC 05 - hx
+  - 🇸🇨 SC 06 - hx
+  - 🇸🇨 SC 07 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -47,5 +87,9 @@ proxy-groups:
   - 🇸🇨 SC 01 - hx
   - 🇸🇨 SC 02 - hx
   - 🇸🇨 SC 03 - hx
+  - 🇸🇨 SC 04 - hx
+  - 🇸🇨 SC 05 - hx
+  - 🇸🇨 SC 06 - hx
+  - 🇸🇨 SC 07 - hx
 rules:
 - MATCH,PROXIES
