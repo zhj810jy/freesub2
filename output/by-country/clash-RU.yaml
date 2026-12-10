@@ -4,29 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇲 AM 01 - hx
+- name: 🇷🇺 俄罗斯 (Russia) 01 - hx
   type: vless
-  server: 157.228.64.73
+  server: 5.23.53.44
   port: 443
-  uuid: aa96f68a-f7db-5d37-a071-de1e5216228e
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 2YpmJrld7oOhI76U0LaU-orxCmPiyWKztRZctECUSR8
-  servername: aera-reserve.duckdns.org
-  client-fingerprint: firefox
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 5.23.53.44
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇲 AM 01 - hx
+  - 🇷🇺 俄罗斯 (Russia) 01 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇲 AM 01 - hx
+  - 🇷🇺 俄罗斯 (Russia) 01 - hx
 rules:
 - MATCH,PROXIES

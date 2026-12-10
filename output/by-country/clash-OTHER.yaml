@@ -5,19 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - hx
-  type: vless
-  server: upload.plumstatic.com
-  port: 443
-  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+  type: vmess
+  server: 172.67.167.78
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: upload.plumstatic.com
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /ws
+    path: /lMnsZUN4/
     headers:
-      Host: upload.plumstatic.com
+      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 02 - hx
   type: vless
   server: oracle.585456.xyz
@@ -34,33 +36,63 @@ proxies:
       Host: oracle.585456.xyz
 - name: 🌐 其他地区 (Other) 03 - hx
   type: vless
-  server: 104.16.10.72
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /
     headers:
-      Host: jp3.yohototo.top
+      Host: site.check-looks.space
 - name: 🌐 其他地区 (Other) 04 - hx
   type: vless
-  server: 104.16.10.56
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
-      Host: jp3.yohototo.top
+      Host: site.check-looks.space
 - name: 🌐 其他地区 (Other) 05 - hx
+  type: vless
+  server: 172.67.74.177
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 06 - hx
+  type: vmess
+  server: 104.27.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 07 - hx
   type: vless
   server: 104.16.111.202
   port: 443
@@ -74,20 +106,20 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 06 - hx
+- name: 🌐 其他地区 (Other) 08 - hx
   type: vless
-  server: oracle.585456.xyz
-  port: 443
-  uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
+  server: 104.17.3.81
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: oracle.585456.xyz
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /oracle-ws
+    path: /
     headers:
-      Host: oracle.585456.xyz
+      Host: site.check-looks.space
 proxy-groups:
 - name: PROXIES
   type: select
@@ -99,6 +131,8 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - hx
   - 🌐 其他地区 (Other) 05 - hx
   - 🌐 其他地区 (Other) 06 - hx
+  - 🌐 其他地区 (Other) 07 - hx
+  - 🌐 其他地区 (Other) 08 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -110,5 +144,7 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - hx
   - 🌐 其他地区 (Other) 05 - hx
   - 🌐 其他地区 (Other) 06 - hx
+  - 🌐 其他地区 (Other) 07 - hx
+  - 🌐 其他地区 (Other) 08 - hx
 rules:
 - MATCH,PROXIES
