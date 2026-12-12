@@ -6,9 +6,9 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - hx
   type: vless
-  server: 144.31.171.1
+  server: 144.31.171.12
   port: 443
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
@@ -24,15 +24,63 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 03 - hx
   type: vless
-  server: 144.31.171.12
+  server: 144.31.171.20
   port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 04 - hx
   type: vless
+  server: 45.92.143.22
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+  servername: 95e489t.pl17.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 05 - hx
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 06 - hx
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 07 - hx
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 08 - hx
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 09 - hx
+  type: vless
   server: 144.31.171.12
   port: 443
   uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
@@ -40,11 +88,11 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 05 - hx
+- name: 🇵🇱 PL 10 - hx
   type: vless
-  server: 144.31.171.20
+  server: 144.31.171.12
   port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
@@ -59,6 +107,11 @@ proxy-groups:
   - 🇵🇱 PL 03 - hx
   - 🇵🇱 PL 04 - hx
   - 🇵🇱 PL 05 - hx
+  - 🇵🇱 PL 06 - hx
+  - 🇵🇱 PL 07 - hx
+  - 🇵🇱 PL 08 - hx
+  - 🇵🇱 PL 09 - hx
+  - 🇵🇱 PL 10 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -69,5 +122,10 @@ proxy-groups:
   - 🇵🇱 PL 03 - hx
   - 🇵🇱 PL 04 - hx
   - 🇵🇱 PL 05 - hx
+  - 🇵🇱 PL 06 - hx
+  - 🇵🇱 PL 07 - hx
+  - 🇵🇱 PL 08 - hx
+  - 🇵🇱 PL 09 - hx
+  - 🇵🇱 PL 10 - hx
 rules:
 - MATCH,PROXIES
