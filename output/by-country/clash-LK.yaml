@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - hx
   type: vless
-  server: 172.64.150.28
+  server: 188.114.98.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -32,33 +32,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 03 - hx
   type: vless
-  server: 104.16.149.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 04 - hx
-  type: vless
-  server: 104.18.32.47
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 05 - hx
-  type: vless
-  server: 170.114.46.6
+  server: 8.6.112.86
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -77,8 +51,6 @@ proxy-groups:
   - 🇱🇰 LK 01 - hx
   - 🇱🇰 LK 02 - hx
   - 🇱🇰 LK 03 - hx
-  - 🇱🇰 LK 04 - hx
-  - 🇱🇰 LK 05 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -87,7 +59,5 @@ proxy-groups:
   - 🇱🇰 LK 01 - hx
   - 🇱🇰 LK 02 - hx
   - 🇱🇰 LK 03 - hx
-  - 🇱🇰 LK 04 - hx
-  - 🇱🇰 LK 05 - hx
 rules:
 - MATCH,PROXIES

@@ -5,35 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - hx
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 47.242.116.137
+  port: 10612
+  cipher: aes-256-gcm
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - hx
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 47.242.116.137
+  port: 10612
+  cipher: aes-256-gcm
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 03 - hx
   type: vless
   server: hk01.nube.mirrorspeed.com
@@ -47,72 +31,21 @@ proxies:
   servername: hk01.nube.mirrorspeed.com
   client-fingerprint: chrome
 - name: 🇭🇰 中国香港 (Hong Kong) 04 - hx
-  type: vless
-  server: hk01.nube.mirrorspeed.com
-  port: 443
-  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  reality-opts:
-    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
-  servername: hk01.nube.mirrorspeed.com
-  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: ''
+    headers:
+      Host: www.pubgmobile.com
 - name: 🇭🇰 中国香港 (Hong Kong) 05 - hx
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - hx
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - hx
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - hx
-  type: vless
-  server: 91.199.84.134
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: speedtest.net
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - hx
   type: vmess
   server: 156.245.232.239
   port: 35043
@@ -137,10 +70,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 03 - hx
   - 🇭🇰 中国香港 (Hong Kong) 04 - hx
   - 🇭🇰 中国香港 (Hong Kong) 05 - hx
-  - 🇭🇰 中国香港 (Hong Kong) 06 - hx
-  - 🇭🇰 中国香港 (Hong Kong) 07 - hx
-  - 🇭🇰 中国香港 (Hong Kong) 08 - hx
-  - 🇭🇰 中国香港 (Hong Kong) 09 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -151,9 +80,5 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 03 - hx
   - 🇭🇰 中国香港 (Hong Kong) 04 - hx
   - 🇭🇰 中国香港 (Hong Kong) 05 - hx
-  - 🇭🇰 中国香港 (Hong Kong) 06 - hx
-  - 🇭🇰 中国香港 (Hong Kong) 07 - hx
-  - 🇭🇰 中国香港 (Hong Kong) 08 - hx
-  - 🇭🇰 中国香港 (Hong Kong) 09 - hx
 rules:
 - MATCH,PROXIES
