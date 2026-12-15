@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 - hx"
+        "🇻🇳 VN 01 - hx",
+        "🇻🇳 VN 02 - hx",
+        "🇻🇳 VN 03 - hx"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 - hx"
+        "🇻🇳 VN 01 - hx",
+        "🇻🇳 VN 02 - hx",
+        "🇻🇳 VN 03 - hx"
       ],
       "url": "https://www.google.com/generate_204"
     },
