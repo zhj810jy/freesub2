@@ -16,18 +16,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇻 LV 02 - hx
-  type: vless
-  server: 45.38.143.210
-  port: 30584
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
-  servername: m.vk.com
-  client-fingerprint: edge
-- name: 🇱🇻 LV 03 - hx
   type: vmess
   server: 87.82.206.15
   port: 11371
@@ -38,6 +26,94 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇱🇻 LV 03 - hx
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇻 LV 04 - hx
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.15
+- name: 🇱🇻 LV 05 - hx
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.17
+- name: 🇱🇻 LV 06 - hx
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.17
+- name: 🇱🇻 LV 07 - hx
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.15
+- name: 🇱🇻 LV 08 - hx
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇻 LV 09 - hx
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇻 LV 10 - hx
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -46,6 +122,13 @@ proxy-groups:
   - 🇱🇻 LV 01 - hx
   - 🇱🇻 LV 02 - hx
   - 🇱🇻 LV 03 - hx
+  - 🇱🇻 LV 04 - hx
+  - 🇱🇻 LV 05 - hx
+  - 🇱🇻 LV 06 - hx
+  - 🇱🇻 LV 07 - hx
+  - 🇱🇻 LV 08 - hx
+  - 🇱🇻 LV 09 - hx
+  - 🇱🇻 LV 10 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -54,5 +137,12 @@ proxy-groups:
   - 🇱🇻 LV 01 - hx
   - 🇱🇻 LV 02 - hx
   - 🇱🇻 LV 03 - hx
+  - 🇱🇻 LV 04 - hx
+  - 🇱🇻 LV 05 - hx
+  - 🇱🇻 LV 06 - hx
+  - 🇱🇻 LV 07 - hx
+  - 🇱🇻 LV 08 - hx
+  - 🇱🇻 LV 09 - hx
+  - 🇱🇻 LV 10 - hx
 rules:
 - MATCH,PROXIES
