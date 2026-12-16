@@ -17,8 +17,63 @@ proxies:
   servername: ''
 - name: 🇳🇴 NO 02 - hx
   type: vmess
+  server: 82.40.51.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇴 NO 03 - hx
+  type: vmess
+  server: 82.40.51.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.40.51.17
+- name: 🇳🇴 NO 04 - hx
+  type: vmess
   server: 82.40.51.15
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.40.51.15
+- name: 🇳🇴 NO 05 - hx
+  type: vmess
+  server: 82.40.51.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.40.51.17
+- name: 🇳🇴 NO 06 - hx
+  type: vmess
+  server: 82.40.51.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.40.51.17
+- name: 🇳🇴 NO 07 - hx
+  type: vmess
+  server: 82.40.51.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -33,6 +88,11 @@ proxy-groups:
   - AUTO
   - 🇳🇴 NO 01 - hx
   - 🇳🇴 NO 02 - hx
+  - 🇳🇴 NO 03 - hx
+  - 🇳🇴 NO 04 - hx
+  - 🇳🇴 NO 05 - hx
+  - 🇳🇴 NO 06 - hx
+  - 🇳🇴 NO 07 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -40,5 +100,10 @@ proxy-groups:
   proxies:
   - 🇳🇴 NO 01 - hx
   - 🇳🇴 NO 02 - hx
+  - 🇳🇴 NO 03 - hx
+  - 🇳🇴 NO 04 - hx
+  - 🇳🇴 NO 05 - hx
+  - 🇳🇴 NO 06 - hx
+  - 🇳🇴 NO 07 - hx
 rules:
 - MATCH,PROXIES
