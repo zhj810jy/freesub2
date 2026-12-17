@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇵🇭 PH 04 - hx
   type: vmess
   server: 217.119.143.10
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 06 - hx
   type: vmess
   server: 217.119.143.10
@@ -91,7 +91,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 09 - hx
   type: vmess
   server: 217.119.143.10
@@ -113,7 +113,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 11 - hx
   type: vmess
   server: 217.119.143.10
