@@ -6,19 +6,6 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - hx
   type: vless
-  server: 172.64.150.43
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🌐 其他地区 (Other) 02 - hx
-  type: vless
   server: 188.114.98.0
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
@@ -31,7 +18,7 @@ proxies:
     path: tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 03 - hx
+- name: 🌐 其他地区 (Other) 02 - hx
   type: vless
   server: 172.67.156.147
   port: 443
@@ -52,7 +39,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - hx
   - 🌐 其他地区 (Other) 02 - hx
-  - 🌐 其他地区 (Other) 03 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -60,6 +46,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - hx
   - 🌐 其他地区 (Other) 02 - hx
-  - 🌐 其他地区 (Other) 03 - hx
 rules:
 - MATCH,PROXIES
