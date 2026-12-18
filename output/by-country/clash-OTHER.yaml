@@ -6,63 +6,46 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - hx
   type: vless
-  server: 172.67.156.147
+  server: cf.877774.xyz
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 4c6f143f-21df-3ac5-8ef0-385000000000
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: plain.d346dgss.workers.dev
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /sync
     headers:
-      Host: jp3.yohototo.top
+      Host: plain.d346dgss.workers.dev
 - name: 🌐 其他地区 (Other) 02 - hx
   type: vless
-  server: 104.16.10.9
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 172.67.74.177
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /
     headers:
-      Host: jp3.yohototo.top
+      Host: site.check-looks.space
 - name: 🌐 其他地区 (Other) 03 - hx
-  type: vmess
-  server: 104.16.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /ws
+    path: /
     headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 04 - hx
-  type: vmess
-  server: 104.21.7.133
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: site.check-looks.space
 proxy-groups:
 - name: PROXIES
   type: select
@@ -71,7 +54,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - hx
   - 🌐 其他地区 (Other) 02 - hx
   - 🌐 其他地区 (Other) 03 - hx
-  - 🌐 其他地区 (Other) 04 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -80,6 +62,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - hx
   - 🌐 其他地区 (Other) 02 - hx
   - 🌐 其他地区 (Other) 03 - hx
-  - 🌐 其他地区 (Other) 04 - hx
 rules:
 - MATCH,PROXIES
