@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇸🇰 SK 01 - hx
   type: vmess
-  server: 178.83.150.8
-  port: 1270
+  server: 178.83.150.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -28,8 +28,8 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 03 - hx
   type: vmess
-  server: 178.83.150.6
-  port: 11371
+  server: 178.83.150.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,15 +39,15 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 04 - hx
   type: vmess
-  server: 217.79.119.67
-  port: 1270
+  server: 178.83.150.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 217.79.119.67
+  servername: ''
 - name: 🇸🇰 SK 05 - hx
   type: vmess
   server: 178.83.150.6
@@ -58,18 +58,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 178.83.150.6
 - name: 🇸🇰 SK 06 - hx
   type: vmess
-  server: 178.83.150.6
-  port: 11371
+  server: 217.79.119.67
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.83.150.6
+  servername: 217.79.119.67
 proxy-groups:
 - name: PROXIES
   type: select
