@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇦🇱 AL 01 - hx
   type: vless
-  server: 78.232.5.178
+  server: 5.78.24.42
   port: 443
   uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
   udp: true
@@ -15,7 +15,7 @@ proxies:
   servername: y0ag4t.qevdul.ir
 - name: 🇦🇱 AL 02 - hx
   type: vless
-  server: 78.232.4.205
+  server: 78.232.5.178
   port: 443
   uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
   udp: true
@@ -24,7 +24,7 @@ proxies:
   servername: y0ag4t.qevdul.ir
 - name: 🇦🇱 AL 03 - hx
   type: vless
-  server: 78.232.4.117
+  server: 78.232.4.205
   port: 443
   uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
   udp: true
@@ -49,6 +49,15 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: y0ag4t.qevdul.ir
+- name: 🇦🇱 AL 06 - hx
+  type: vless
+  server: 78.232.4.117
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: y0ag4t.qevdul.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -59,6 +68,7 @@ proxy-groups:
   - 🇦🇱 AL 03 - hx
   - 🇦🇱 AL 04 - hx
   - 🇦🇱 AL 05 - hx
+  - 🇦🇱 AL 06 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -69,5 +79,6 @@ proxy-groups:
   - 🇦🇱 AL 03 - hx
   - 🇦🇱 AL 04 - hx
   - 🇦🇱 AL 05 - hx
+  - 🇦🇱 AL 06 - hx
 rules:
 - MATCH,PROXIES

@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - hx"
+        "🌐 其他地区 (Other) 01 - hx",
+        "🌐 其他地区 (Other) 02 - hx"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - hx"
+        "🌐 其他地区 (Other) 01 - hx",
+        "🌐 其他地区 (Other) 02 - hx"
       ],
       "url": "https://www.google.com/generate_204"
     },
