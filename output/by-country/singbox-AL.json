@@ -6,16 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - hx",
-        "🇺🇸 美国 (United States) 02 (家宽) - hx"
+        "🇦🇱 AL 01 - hx",
+        "🇦🇱 AL 02 - hx",
+        "🇦🇱 AL 03 - hx",
+        "🇦🇱 AL 04 - hx",
+        "🇦🇱 AL 05 - hx"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - hx",
-        "🇺🇸 美国 (United States) 02 (家宽) - hx"
+        "🇦🇱 AL 01 - hx",
+        "🇦🇱 AL 02 - hx",
+        "🇦🇱 AL 03 - hx",
+        "🇦🇱 AL 04 - hx",
+        "🇦🇱 AL 05 - hx"
       ],
       "url": "https://www.google.com/generate_204"
     },
