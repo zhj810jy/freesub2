@@ -6,20 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇱 AL 01 - hx",
-        "🇦🇱 AL 02 - hx",
-        "🇦🇱 AL 03 - hx",
-        "🇦🇱 AL 04 - hx"
+        "🇻🇳 VN 01 (家宽) - hx"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇱 AL 01 - hx",
-        "🇦🇱 AL 02 - hx",
-        "🇦🇱 AL 03 - hx",
-        "🇦🇱 AL 04 - hx"
+        "🇻🇳 VN 01 (家宽) - hx"
       ],
       "url": "https://www.google.com/generate_204"
     },
