@@ -17,8 +17,8 @@ proxies:
   servername: None
 - name: 🇵🇹 PT 02 - hx
   type: vmess
-  server: 185.222.203.8
-  port: 1270
+  server: 185.222.203.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -35,8 +35,8 @@ proxies:
   udp: true
 - name: 🇵🇹 PT 04 - hx
   type: vmess
-  server: 185.222.203.6
-  port: 11371
+  server: 185.222.203.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
