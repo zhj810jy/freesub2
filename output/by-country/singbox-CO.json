@@ -7,9 +7,7 @@
       "outbounds": [
         "auto",
         "🇨🇴 CO 01 - hx",
-        "🇨🇴 CO 02 - hx",
-        "🇨🇴 CO 03 - hx",
-        "🇨🇴 CO 04 - hx"
+        "🇨🇴 CO 02 - hx"
       ]
     },
     {
@@ -17,9 +15,7 @@
       "tag": "auto",
       "outbounds": [
         "🇨🇴 CO 01 - hx",
-        "🇨🇴 CO 02 - hx",
-        "🇨🇴 CO 03 - hx",
-        "🇨🇴 CO 04 - hx"
+        "🇨🇴 CO 02 - hx"
       ],
       "url": "https://www.google.com/generate_204"
     },
