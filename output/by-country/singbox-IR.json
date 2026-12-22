@@ -6,24 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇲 TM 01 - hx",
-        "🇹🇲 TM 02 - hx",
-        "🇹🇲 TM 03 - hx",
-        "🇹🇲 TM 04 - hx",
-        "🇹🇲 TM 05 - hx",
-        "🇹🇲 TM 06 - hx"
+        "🇮🇷 IR 01 - hx"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇲 TM 01 - hx",
-        "🇹🇲 TM 02 - hx",
-        "🇹🇲 TM 03 - hx",
-        "🇹🇲 TM 04 - hx",
-        "🇹🇲 TM 05 - hx",
-        "🇹🇲 TM 06 - hx"
+        "🇮🇷 IR 01 - hx"
       ],
       "url": "https://www.google.com/generate_204"
     },
