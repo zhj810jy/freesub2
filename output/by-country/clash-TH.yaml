@@ -14,18 +14,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.49.17
+  servername: ''
 - name: 🇹🇭 TH 02 - hx
   type: vmess
-  server: 82.110.49.17
-  port: 1270
+  server: 158.173.247.130
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 03 - hx
   type: vmess
   server: 158.173.247.130
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 04 - hx
   type: vmess
   server: 82.110.49.17
@@ -47,14 +47,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.110.49.17
 - name: 🇹🇭 TH 05 - hx
-  type: ss
-  server: 158.173.247.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇭 TH 06 - hx
   type: vmess
   server: 158.173.247.130
@@ -67,17 +71,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 07 - hx
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 08 - hx
   type: vmess
   server: 8.213.195.38
   port: 31674
@@ -92,20 +85,36 @@ proxies:
     path: /111
     headers:
       Host: None
-- name: 🇹🇭 TH 09 - hx
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+- name: 🇹🇭 TH 08 - hx
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
+  servername: ''
+- name: 🇹🇭 TH 09 - hx
+  type: ss
+  server: 158.173.247.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇹🇭 TH 10 - hx
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 11 - hx
   type: vmess
   server: 158.173.247.130
   port: 11371
@@ -116,30 +125,19 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇹🇭 TH 11 - hx
+- name: 🇹🇭 TH 12 - hx
   type: vless
   server: aisplay.ais.co.th
   port: 80
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /yay
+    path: /hag
     headers:
-      Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 TH 12 - hx
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+      Host: dqui7e5fwurxg.cloudfront.net
 - name: 🇹🇭 TH 13 - hx
   type: vless
   server: aisplay.ais.co.th
@@ -154,6 +152,32 @@ proxies:
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
 - name: 🇹🇭 TH 14 - hx
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 TH 15 - hx
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 TH 16 - hx
   type: vmess
   server: 158.173.247.130
   port: 11371
@@ -164,24 +188,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 15 - hx
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 16 - hx
-  type: ss
-  server: 158.173.247.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇹🇭 TH 17 - hx
   type: vmess
   server: 82.110.49.17
@@ -195,6 +201,35 @@ proxies:
   servername: 82.110.49.17
 - name: 🇹🇭 TH 18 - hx
   type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 19 - hx
+  type: ss
+  server: 158.173.247.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇭 TH 20 - hx
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 21 - hx
+  type: vmess
   server: 82.110.49.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -204,33 +239,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 19 - hx
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+- name: 🇹🇭 TH 22 - hx
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 TH 20 - hx
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 TH 21 - hx
+  servername: ''
+- name: 🇹🇭 TH 23 - hx
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -269,6 +289,8 @@ proxy-groups:
   - 🇹🇭 TH 19 - hx
   - 🇹🇭 TH 20 - hx
   - 🇹🇭 TH 21 - hx
+  - 🇹🇭 TH 22 - hx
+  - 🇹🇭 TH 23 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -295,5 +317,7 @@ proxy-groups:
   - 🇹🇭 TH 19 - hx
   - 🇹🇭 TH 20 - hx
   - 🇹🇭 TH 21 - hx
+  - 🇹🇭 TH 22 - hx
+  - 🇹🇭 TH 23 - hx
 rules:
 - MATCH,PROXIES

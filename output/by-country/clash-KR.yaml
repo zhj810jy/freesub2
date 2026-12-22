@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - hx
   type: vmess
-  server: 158.247.233.85
+  server: 141.164.54.56
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,10 +14,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.247.233.85
+  servername: xmfhlpy.com
 - name: 🇰🇷 韩国 (South Korea) 02 - hx
   type: vmess
-  server: 141.164.34.105
+  server: 158.247.225.206
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,10 +25,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇰🇷 韩国 (South Korea) 03 - hx
   type: vmess
-  server: 158.247.225.206
+  server: 141.164.37.134
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,11 +36,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 141.164.37.134
 - name: 🇰🇷 韩国 (South Korea) 04 - hx
   type: vmess
-  server: 158.247.225.206
-  port: 1270
+  server: 158.247.233.85
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -58,10 +58,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 06 - hx
   type: vmess
-  server: 158.247.225.206
+  server: 141.164.34.105
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -80,44 +80,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇰🇷 韩国 (South Korea) 08 - hx
-  type: ss
-  server: 141.164.34.105
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇷 韩国 (South Korea) 09 - hx
-  type: ss
-  server: 141.164.37.134
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇷 韩国 (South Korea) 10 - hx
-  type: vmess
-  server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇰🇷 韩国 (South Korea) 11 - hx
-  type: vmess
-  server: 141.164.54.56
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 12 - hx
+- name: 🇰🇷 韩国 (South Korea) 08 - hx
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -130,18 +94,42 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 13 - hx
+- name: 🇰🇷 韩国 (South Korea) 09 - hx
   type: vmess
-  server: 141.164.54.56
-  port: 11371
+  server: 158.247.225.206
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇰🇷 韩国 (South Korea) 14 - hx
+  servername: 158.247.225.206
+- name: 🇰🇷 韩国 (South Korea) 10 - hx
+  type: vmess
+  server: 158.247.225.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 11 - hx
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 12 - hx
   type: vmess
   server: 141.164.34.105
   port: 1270
@@ -151,18 +139,34 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 15 - hx
-  type: vmess
-  server: 141.164.54.56
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  servername: None
+- name: 🇰🇷 韩国 (South Korea) 13 - hx
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 14 - hx
+  type: ss
+  server: 141.164.34.105
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 15 - hx
+  type: ss
+  server: 158.247.233.85
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇰🇷 韩国 (South Korea) 16 - hx
   type: vless
   server: 152.69.226.63
@@ -186,18 +190,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇰🇷 韩国 (South Korea) 18 - hx
   type: vmess
-  server: 141.164.34.105
-  port: 1270
+  server: 141.164.54.56
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 141.164.54.56
 - name: 🇰🇷 韩国 (South Korea) 19 - hx
   type: vmess
   server: 158.247.233.85
@@ -211,8 +215,8 @@ proxies:
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 20 - hx
   type: vmess
-  server: 141.164.54.56
-  port: 11371
+  server: 141.164.37.134
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -222,40 +226,38 @@ proxies:
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 21 - hx
   type: vmess
-  server: 158.247.225.206
-  port: 1270
+  server: 158.247.233.85
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇰🇷 韩国 (South Korea) 22 - hx
-  type: vmess
-  server: 158.247.233.85
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 23 - hx
-  type: vmess
-  server: 158.247.233.85
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 141.164.54.56
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 24 - hx
   type: vmess
-  server: 158.247.225.206
+  server: 141.164.37.134
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -263,11 +265,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.247.225.206
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 25 - hx
   type: vmess
-  server: 158.247.233.85
-  port: 11371
+  server: 141.164.37.134
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -290,8 +292,8 @@ proxies:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 27 - hx
   type: vmess
-  server: 141.164.34.105
-  port: 1270
+  server: 141.164.54.56
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -309,38 +311,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 141.164.34.105
 - name: 🇰🇷 韩国 (South Korea) 29 - hx
-  type: vmess
-  server: 132.145.80.230
-  port: 80
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 'null'
-- name: 🇰🇷 韩国 (South Korea) 30 - hx
-  type: vmess
-  server: 132.145.80.230
-  port: 80
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 132.145.80.230
-- name: 🇰🇷 韩国 (South Korea) 31 - hx
   type: vmess
   server: 141.164.37.134
   port: 1270
@@ -350,8 +322,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 32 - hx
+  servername: None
+- name: 🇰🇷 韩国 (South Korea) 30 - hx
   type: vmess
   server: 158.247.225.206
   port: 1270
@@ -361,19 +333,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇰🇷 韩国 (South Korea) 33 - hx
-  type: vmess
-  server: 141.164.37.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 34 - hx
+- name: 🇰🇷 韩国 (South Korea) 31 - hx
   type: vmess
   server: 141.164.34.105
   port: 1270
@@ -383,7 +344,102 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
+- name: 🇰🇷 韩国 (South Korea) 32 - hx
+  type: vmess
+  server: 141.164.34.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 33 - hx
+  type: ss
+  server: 141.164.37.134
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 34 - hx
+  type: vmess
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 35 - hx
+  type: vmess
+  server: 141.164.34.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 36 - hx
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇰🇷 韩国 (South Korea) 37 - hx
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 38 - hx
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 39 - hx
+  type: vmess
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.247.233.85
+- name: 🇰🇷 韩国 (South Korea) 40 - hx
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -423,6 +479,12 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 32 - hx
   - 🇰🇷 韩国 (South Korea) 33 - hx
   - 🇰🇷 韩国 (South Korea) 34 - hx
+  - 🇰🇷 韩国 (South Korea) 35 - hx
+  - 🇰🇷 韩国 (South Korea) 36 - hx
+  - 🇰🇷 韩国 (South Korea) 37 - hx
+  - 🇰🇷 韩国 (South Korea) 38 - hx
+  - 🇰🇷 韩国 (South Korea) 39 - hx
+  - 🇰🇷 韩国 (South Korea) 40 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -462,5 +524,11 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 32 - hx
   - 🇰🇷 韩国 (South Korea) 33 - hx
   - 🇰🇷 韩国 (South Korea) 34 - hx
+  - 🇰🇷 韩国 (South Korea) 35 - hx
+  - 🇰🇷 韩国 (South Korea) 36 - hx
+  - 🇰🇷 韩国 (South Korea) 37 - hx
+  - 🇰🇷 韩国 (South Korea) 38 - hx
+  - 🇰🇷 韩国 (South Korea) 39 - hx
+  - 🇰🇷 韩国 (South Korea) 40 - hx
 rules:
 - MATCH,PROXIES
