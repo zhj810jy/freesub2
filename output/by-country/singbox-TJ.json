@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇯 TJ 01 - hx"
+        "🇹🇯 TJ 01 - hx",
+        "🇹🇯 TJ 02 - hx",
+        "🇹🇯 TJ 03 - hx",
+        "🇹🇯 TJ 04 - hx",
+        "🇹🇯 TJ 05 - hx"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇯 TJ 01 - hx"
+        "🇹🇯 TJ 01 - hx",
+        "🇹🇯 TJ 02 - hx",
+        "🇹🇯 TJ 03 - hx",
+        "🇹🇯 TJ 04 - hx",
+        "🇹🇯 TJ 05 - hx"
       ],
       "url": "https://www.google.com/generate_204"
     },
