@@ -5,53 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇵 NP 01 - hx
-  type: ss
-  server: 147.136.86.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇵 NP 02 - hx
-  type: ss
-  server: 147.136.86.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇵 NP 03 - hx
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 04 - hx
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 05 - hx
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 06 - hx
   type: vmess
   server: 147.136.86.8
   port: 1270
@@ -62,7 +15,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇳🇵 NP 07 - hx
+- name: 🇳🇵 NP 02 - hx
+  type: ss
+  server: 147.136.86.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇵 NP 03 - hx
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 04 - hx
   type: vmess
   server: 147.136.86.8
   port: 1270
@@ -73,10 +44,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇵 NP 08 - hx
+- name: 🇳🇵 NP 05 - hx
+  type: ss
+  server: 147.136.86.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇵 NP 06 - hx
   type: vmess
   server: 147.136.86.6
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 07 - hx
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 08 - hx
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -95,6 +95,46 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇳🇵 NP 10 - hx
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 11 - hx
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 12 - hx
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 13 - hx
+  type: ss
+  server: 147.136.86.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -109,6 +149,10 @@ proxy-groups:
   - 🇳🇵 NP 07 - hx
   - 🇳🇵 NP 08 - hx
   - 🇳🇵 NP 09 - hx
+  - 🇳🇵 NP 10 - hx
+  - 🇳🇵 NP 11 - hx
+  - 🇳🇵 NP 12 - hx
+  - 🇳🇵 NP 13 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -123,5 +167,9 @@ proxy-groups:
   - 🇳🇵 NP 07 - hx
   - 🇳🇵 NP 08 - hx
   - 🇳🇵 NP 09 - hx
+  - 🇳🇵 NP 10 - hx
+  - 🇳🇵 NP 11 - hx
+  - 🇳🇵 NP 12 - hx
+  - 🇳🇵 NP 13 - hx
 rules:
 - MATCH,PROXIES
