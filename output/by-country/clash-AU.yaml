@@ -14,18 +14,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 02 - hx
-  type: vmess
-  server: 158.173.18.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 158.173.18.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇦🇺 澳大利亚 (Australia) 03 - hx
   type: vmess
   server: 158.173.18.8
@@ -38,60 +34,87 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 04 - hx
-  type: vmess
-  server: 158.173.18.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.18.37.154
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇦🇺 澳大利亚 (Australia) 05 - hx
-  type: vmess
-  server: 158.173.18.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.18.93.7
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇦🇺 澳大利亚 (Australia) 06 - hx
   type: ss
-  server: 158.173.18.209
+  server: 158.173.18.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇺 澳大利亚 (Australia) 07 - hx
-  type: ss
-  server: 158.173.18.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: icook.tw
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇦🇺 澳大利亚 (Australia) 08 - hx
+  type: vmess
+  server: 158.173.18.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 09 - hx
   type: ss
   server: 158.173.18.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇺 澳大利亚 (Australia) 09 - hx
-  type: vmess
-  server: 158.173.18.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 10 - hx
+  type: vless
+  server: 104.25.240.209
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇦🇺 澳大利亚 (Australia) 11 - hx
   type: vmess
   server: 158.173.18.8
   port: 1270
@@ -102,13 +125,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇺 澳大利亚 (Australia) 11 - hx
+- name: 🇦🇺 澳大利亚 (Australia) 12 - hx
   type: ss
   server: 158.173.18.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇦🇺 澳大利亚 (Australia) 13 - hx
+  type: vmess
+  server: 158.173.18.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -125,6 +159,8 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 09 - hx
   - 🇦🇺 澳大利亚 (Australia) 10 - hx
   - 🇦🇺 澳大利亚 (Australia) 11 - hx
+  - 🇦🇺 澳大利亚 (Australia) 12 - hx
+  - 🇦🇺 澳大利亚 (Australia) 13 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -141,5 +177,7 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 09 - hx
   - 🇦🇺 澳大利亚 (Australia) 10 - hx
   - 🇦🇺 澳大利亚 (Australia) 11 - hx
+  - 🇦🇺 澳大利亚 (Australia) 12 - hx
+  - 🇦🇺 澳大利亚 (Australia) 13 - hx
 rules:
 - MATCH,PROXIES
