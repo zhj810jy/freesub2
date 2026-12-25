@@ -14,10 +14,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.24
+  servername: ''
 - name: 🇧🇷 BR 02 - hx
   type: vmess
-  server: 151.244.213.42
+  server: 151.244.213.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,40 +25,28 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.244.213.33
 - name: 🇧🇷 BR 03 - hx
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.244.213.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.42
 - name: 🇧🇷 BR 04 - hx
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.42
 - name: 🇧🇷 BR 05 - hx
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.51
 - name: 🇧🇷 BR 06 - hx
   type: vmess
   server: 151.244.213.51
@@ -69,24 +57,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.51
+  servername: ''
 - name: 🇧🇷 BR 07 - hx
-  type: ss
-  server: 151.244.213.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 08 - hx
-  type: ss
-  server: 151.244.213.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 09 - hx
   type: vmess
-  server: 151.244.213.24
+  server: 151.244.213.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -94,10 +68,93 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.24
-- name: 🇧🇷 BR 10 - hx
+  servername: ''
+- name: 🇧🇷 BR 08 - hx
   type: vmess
-  server: 151.244.213.62
+  server: 151.244.213.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.26
+- name: 🇧🇷 BR 09 - hx
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇧🇷 BR 10 - hx
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 11 - hx
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 12 - hx
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 13 - hx
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇧🇷 BR 14 - hx
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 15 - hx
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 16 - hx
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 17 - hx
+  type: vmess
+  server: 151.244.213.53
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -106,9 +163,97 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇷 BR 11 - hx
+- name: 🇧🇷 BR 18 - hx
+  type: vmess
+  server: 151.244.213.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 19 - hx
+  type: vmess
+  server: 151.244.213.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.35
+- name: 🇧🇷 BR 20 - hx
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.33
+- name: 🇧🇷 BR 21 - hx
+  type: vmess
+  server: 151.244.213.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.26
+- name: 🇧🇷 BR 22 - hx
+  type: vmess
+  server: 151.244.213.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.60
+- name: 🇧🇷 BR 23 - hx
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 24 - hx
+  type: vmess
+  server: 151.244.213.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.60
+- name: 🇧🇷 BR 25 - hx
+  type: vmess
+  server: 103.14.27.207
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇷 BR 26 - hx
   type: ss
-  server: 151.244.213.9
+  server: 103.14.27.239
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -129,6 +274,21 @@ proxy-groups:
   - 🇧🇷 BR 09 - hx
   - 🇧🇷 BR 10 - hx
   - 🇧🇷 BR 11 - hx
+  - 🇧🇷 BR 12 - hx
+  - 🇧🇷 BR 13 - hx
+  - 🇧🇷 BR 14 - hx
+  - 🇧🇷 BR 15 - hx
+  - 🇧🇷 BR 16 - hx
+  - 🇧🇷 BR 17 - hx
+  - 🇧🇷 BR 18 - hx
+  - 🇧🇷 BR 19 - hx
+  - 🇧🇷 BR 20 - hx
+  - 🇧🇷 BR 21 - hx
+  - 🇧🇷 BR 22 - hx
+  - 🇧🇷 BR 23 - hx
+  - 🇧🇷 BR 24 - hx
+  - 🇧🇷 BR 25 - hx
+  - 🇧🇷 BR 26 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -145,5 +305,20 @@ proxy-groups:
   - 🇧🇷 BR 09 - hx
   - 🇧🇷 BR 10 - hx
   - 🇧🇷 BR 11 - hx
+  - 🇧🇷 BR 12 - hx
+  - 🇧🇷 BR 13 - hx
+  - 🇧🇷 BR 14 - hx
+  - 🇧🇷 BR 15 - hx
+  - 🇧🇷 BR 16 - hx
+  - 🇧🇷 BR 17 - hx
+  - 🇧🇷 BR 18 - hx
+  - 🇧🇷 BR 19 - hx
+  - 🇧🇷 BR 20 - hx
+  - 🇧🇷 BR 21 - hx
+  - 🇧🇷 BR 22 - hx
+  - 🇧🇷 BR 23 - hx
+  - 🇧🇷 BR 24 - hx
+  - 🇧🇷 BR 25 - hx
+  - 🇧🇷 BR 26 - hx
 rules:
 - MATCH,PROXIES

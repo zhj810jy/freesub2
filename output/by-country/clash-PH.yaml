@@ -5,6 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇭 PH 01 - hx
+  type: ss
+  server: 217.119.143.11
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇭 PH 02 - hx
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇵🇭 PH 03 - hx
   type: vmess
   server: 217.119.143.8
   port: 11371
@@ -15,35 +33,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇭 PH 02 - hx
+- name: 🇵🇭 PH 04 - hx
   type: ss
   server: 217.119.143.20
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇭 PH 03 - hx
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 04 - hx
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇵🇭 PH 05 - hx
   type: vmess
   server: 217.119.143.10
@@ -54,7 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇵🇭 PH 06 - hx
   type: vmess
   server: 217.119.143.8
@@ -65,18 +61,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 07 - hx
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 08 - hx
   type: vmess
   server: 217.119.143.10
@@ -89,13 +85,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇵🇭 PH 09 - hx
-  type: ss
-  server: 217.119.143.11
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇭 PH 10 - hx
   type: vmess
   server: 217.119.143.8
   port: 11371
@@ -105,7 +94,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -120,7 +109,6 @@ proxy-groups:
   - 🇵🇭 PH 07 - hx
   - 🇵🇭 PH 08 - hx
   - 🇵🇭 PH 09 - hx
-  - 🇵🇭 PH 10 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -135,6 +123,5 @@ proxy-groups:
   - 🇵🇭 PH 07 - hx
   - 🇵🇭 PH 08 - hx
   - 🇵🇭 PH 09 - hx
-  - 🇵🇭 PH 10 - hx
 rules:
 - MATCH,PROXIES
