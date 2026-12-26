@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - hx
   type: vless
-  server: 172.67.67.89
+  server: icook.hk
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -20,7 +20,7 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - hx
   type: vless
-  server: www.hltv.org
+  server: 104.18.9.55
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -34,7 +34,7 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 03 - hx
   type: vless
-  server: cf.0sm.com
+  server: 104.21.90.210
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -48,37 +48,7 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 04 - hx
   type: vless
-  server: 104.21.0.1
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 05 - hx
-  type: vmess
-  server: 104.16.231.132
-  port: 443
-  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: scanned-besides-minute-automation.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
-    headers:
-      Host: scanned-besides-minute-automation.trycloudflare.com
-- name: 🌐 其他地区 (Other) 06 - hx
-  type: vless
-  server: bestcf.030101.xyz
+  server: www.garmin.com
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -99,8 +69,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - hx
   - 🌐 其他地区 (Other) 03 - hx
   - 🌐 其他地区 (Other) 04 - hx
-  - 🌐 其他地区 (Other) 05 - hx
-  - 🌐 其他地区 (Other) 06 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -110,7 +78,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - hx
   - 🌐 其他地区 (Other) 03 - hx
   - 🌐 其他地区 (Other) 04 - hx
-  - 🌐 其他地区 (Other) 05 - hx
-  - 🌐 其他地区 (Other) 06 - hx
 rules:
 - MATCH,PROXIES
