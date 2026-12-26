@@ -6,16 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - hx",
-        "🇺🇸 美国 (United States) 02 (家宽) - hx"
+        "🇯🇵 日本 (Japan) 01 (家宽) - hx",
+        "🇺🇸 美国 (United States) 02 (家宽) - hx",
+        "🇻🇳 VN 03 (家宽) - hx"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - hx",
-        "🇺🇸 美国 (United States) 02 (家宽) - hx"
+        "🇯🇵 日本 (Japan) 01 (家宽) - hx",
+        "🇺🇸 美国 (United States) 02 (家宽) - hx",
+        "🇻🇳 VN 03 (家宽) - hx"
       ],
       "url": "https://www.google.com/generate_204"
     },
