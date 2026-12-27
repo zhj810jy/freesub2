@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇱 IL 01 - hx
-  type: vmess
-  server: 79.176.255.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 79.176.255.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 79.176.255.6
 - name: 🇮🇱 IL 02 - hx
   type: ss
   server: 79.176.255.18
@@ -24,7 +20,7 @@ proxies:
   udp: true
 - name: 🇮🇱 IL 03 - hx
   type: ss
-  server: 79.176.255.9
+  server: 169.150.248.97
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -40,17 +36,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 79.176.255.15
-- name: 🇮🇱 IL 05 - hx
-  type: vmess
-  server: 169.150.248.97
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -60,7 +45,6 @@ proxy-groups:
   - 🇮🇱 IL 02 - hx
   - 🇮🇱 IL 03 - hx
   - 🇮🇱 IL 04 - hx
-  - 🇮🇱 IL 05 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -70,6 +54,5 @@ proxy-groups:
   - 🇮🇱 IL 02 - hx
   - 🇮🇱 IL 03 - hx
   - 🇮🇱 IL 04 - hx
-  - 🇮🇱 IL 05 - hx
 rules:
 - MATCH,PROXIES

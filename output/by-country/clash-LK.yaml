@@ -6,6 +6,17 @@ log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - hx
   type: vmess
+  server: 95.134.118.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇱🇰 LK 02 - hx
+  type: vmess
   server: 95.134.118.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,14 +26,32 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 02 - hx
+- name: 🇱🇰 LK 03 - hx
+  type: vmess
+  server: 95.134.118.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 04 - hx
   type: ss
   server: 95.134.118.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇱🇰 LK 03 - hx
+- name: 🇱🇰 LK 05 - hx
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇱🇰 LK 06 - hx
   type: vmess
   server: 95.134.118.6
   port: 11371
@@ -33,7 +62,62 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 04 - hx
+- name: 🇱🇰 LK 07 - hx
+  type: vmess
+  server: 95.134.118.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 08 - hx
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 09 - hx
+  type: vmess
+  server: 95.134.118.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇱🇰 LK 10 - hx
+  type: vmess
+  server: 95.134.118.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 11 - hx
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 12 - hx
   type: vmess
   server: 95.134.118.8
   port: 1270
@@ -43,10 +127,54 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 05 - hx
+  servername: xmfhlpy.com
+- name: 🇱🇰 LK 13 - hx
   type: vmess
-  server: 95.134.118.8
+  server: 95.134.118.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 14 - hx
+  type: vmess
+  server: 95.134.118.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 15 - hx
+  type: vmess
+  server: 95.134.118.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 16 - hx
+  type: vmess
+  server: 95.134.118.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 17 - hx
+  type: vmess
+  server: 95.134.118.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -65,6 +193,18 @@ proxy-groups:
   - 🇱🇰 LK 03 - hx
   - 🇱🇰 LK 04 - hx
   - 🇱🇰 LK 05 - hx
+  - 🇱🇰 LK 06 - hx
+  - 🇱🇰 LK 07 - hx
+  - 🇱🇰 LK 08 - hx
+  - 🇱🇰 LK 09 - hx
+  - 🇱🇰 LK 10 - hx
+  - 🇱🇰 LK 11 - hx
+  - 🇱🇰 LK 12 - hx
+  - 🇱🇰 LK 13 - hx
+  - 🇱🇰 LK 14 - hx
+  - 🇱🇰 LK 15 - hx
+  - 🇱🇰 LK 16 - hx
+  - 🇱🇰 LK 17 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -75,5 +215,17 @@ proxy-groups:
   - 🇱🇰 LK 03 - hx
   - 🇱🇰 LK 04 - hx
   - 🇱🇰 LK 05 - hx
+  - 🇱🇰 LK 06 - hx
+  - 🇱🇰 LK 07 - hx
+  - 🇱🇰 LK 08 - hx
+  - 🇱🇰 LK 09 - hx
+  - 🇱🇰 LK 10 - hx
+  - 🇱🇰 LK 11 - hx
+  - 🇱🇰 LK 12 - hx
+  - 🇱🇰 LK 13 - hx
+  - 🇱🇰 LK 14 - hx
+  - 🇱🇰 LK 15 - hx
+  - 🇱🇰 LK 16 - hx
+  - 🇱🇰 LK 17 - hx
 rules:
 - MATCH,PROXIES
