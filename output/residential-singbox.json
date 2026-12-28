@@ -6,16 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - hx",
-        "🇱🇺 LU 02 (家宽) - hx"
+        "🇯🇵 日本 (Japan) 01 (家宽) - hx",
+        "🇳🇱 荷兰 (Netherlands) 02 (家宽) - hx",
+        "🇱🇺 LU 03 (家宽) - hx",
+        "🇺🇸 美国 (United States) 04 (家宽) - hx",
+        "🇻🇳 VN 05 (家宽) - hx"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - hx",
-        "🇱🇺 LU 02 (家宽) - hx"
+        "🇯🇵 日本 (Japan) 01 (家宽) - hx",
+        "🇳🇱 荷兰 (Netherlands) 02 (家宽) - hx",
+        "🇱🇺 LU 03 (家宽) - hx",
+        "🇺🇸 美国 (United States) 04 (家宽) - hx",
+        "🇻🇳 VN 05 (家宽) - hx"
       ],
       "url": "https://www.google.com/generate_204"
     },

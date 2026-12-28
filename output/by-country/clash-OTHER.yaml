@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - hx
   type: vless
-  server: xx.jimobenpao.com
+  server: www.digitalocean.com
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -20,21 +20,21 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - hx
   type: vless
-  server: www.shopify.com
+  server: 162.159.249.219
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: b538377e-c372-414d-bd02-becfed21852f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: shazam.wbciran.com
   network: ws
   ws-opts:
-    path: /
+    path: /u7HtaBd
     headers:
-      Host: xx.jimobenpao.com
+      Host: shazam.wbciran.com
 - name: 🌐 其他地区 (Other) 03 - hx
   type: vless
-  server: 104.18.40.199
+  server: 172.67.67.89
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -48,7 +48,7 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 04 - hx
   type: vless
-  server: 172.64.145.58
+  server: time.is
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -62,7 +62,7 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 05 - hx
   type: vless
-  server: 104.17.187.57
+  server: 172.64.145.58
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -76,21 +76,20 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 06 - hx
   type: vless
-  server: 104.17.139.125
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /
+    path: /Telegram-XV2ry2?ed=2048
     headers:
-      Host: xx.jimobenpao.com
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
 - name: 🌐 其他地区 (Other) 07 - hx
   type: vless
-  server: 104.16.180.112
+  server: 104.21.80.43
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -104,7 +103,49 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 08 - hx
   type: vless
-  server: 104.18.8.55
+  server: 172.64.146.66
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ex3r.qzz.io
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
+- name: 🌐 其他地区 (Other) 09 - hx
+  type: vless
+  server: 104.18.41.190
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ex3r.qzz.io
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
+- name: 🌐 其他地区 (Other) 10 - hx
+  type: vless
+  server: 172.64.149.65
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+- name: 🌐 其他地区 (Other) 11 - hx
+  type: vless
+  server: 104.17.139.125
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -116,6 +157,187 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 12 - hx
+  type: vless
+  server: 104.17.139.125
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 13 - hx
+  type: vless
+  server: 172.67.160.192
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: nuclear.us.kg
+  network: ws
+  ws-opts:
+    path: /free/103.101.153.32:443
+    headers:
+      Host: nuclear.us.kg
+- name: 🌐 其他地区 (Other) 14 - hx
+  type: vless
+  server: 172.67.160.192
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: nuclear.us.kg
+  network: ws
+  ws-opts:
+    path: /free/1.226.227.169:50001
+    headers:
+      Host: nuclear.us.kg
+- name: 🌐 其他地区 (Other) 15 - hx
+  type: vless
+  server: 172.64.147.154
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+- name: 🌐 其他地区 (Other) 16 - hx
+  type: vless
+  server: 104.21.54.6
+  port: 443
+  uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xtdp.akaram-5624-cba.workers.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xtdp.akaram-5624-cba.workers.dev
+- name: 🌐 其他地区 (Other) 17 - hx
+  type: vless
+  server: 104.17.134.117
+  port: 2096
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 18 - hx
+  type: vless
+  server: icook.hk
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 19 - hx
+  type: vless
+  server: 104.25.240.209
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 20 - hx
+  type: vless
+  server: www.price.com.hk
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 21 - hx
+  type: vless
+  server: 104.21.14.232
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: nuclear.us.kg
+  network: ws
+  ws-opts:
+    path: /free/1.226.227.169:50001
+    headers:
+      Host: nuclear.us.kg
+- name: 🌐 其他地区 (Other) 22 - hx
+  type: vless
+  server: 104.20.28.233
+  port: 443
+  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: e33xr.qzz.io
+  network: ws
+  ws-opts:
+    path: /id-amz
+    headers:
+      Host: e33xr.qzz.io
+- name: 🌐 其他地区 (Other) 23 - hx
+  type: vless
+  server: xx.jimobenpao.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 24 - hx
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -129,6 +351,22 @@ proxy-groups:
   - 🌐 其他地区 (Other) 06 - hx
   - 🌐 其他地区 (Other) 07 - hx
   - 🌐 其他地区 (Other) 08 - hx
+  - 🌐 其他地区 (Other) 09 - hx
+  - 🌐 其他地区 (Other) 10 - hx
+  - 🌐 其他地区 (Other) 11 - hx
+  - 🌐 其他地区 (Other) 12 - hx
+  - 🌐 其他地区 (Other) 13 - hx
+  - 🌐 其他地区 (Other) 14 - hx
+  - 🌐 其他地区 (Other) 15 - hx
+  - 🌐 其他地区 (Other) 16 - hx
+  - 🌐 其他地区 (Other) 17 - hx
+  - 🌐 其他地区 (Other) 18 - hx
+  - 🌐 其他地区 (Other) 19 - hx
+  - 🌐 其他地区 (Other) 20 - hx
+  - 🌐 其他地区 (Other) 21 - hx
+  - 🌐 其他地区 (Other) 22 - hx
+  - 🌐 其他地区 (Other) 23 - hx
+  - 🌐 其他地区 (Other) 24 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -142,5 +380,21 @@ proxy-groups:
   - 🌐 其他地区 (Other) 06 - hx
   - 🌐 其他地区 (Other) 07 - hx
   - 🌐 其他地区 (Other) 08 - hx
+  - 🌐 其他地区 (Other) 09 - hx
+  - 🌐 其他地区 (Other) 10 - hx
+  - 🌐 其他地区 (Other) 11 - hx
+  - 🌐 其他地区 (Other) 12 - hx
+  - 🌐 其他地区 (Other) 13 - hx
+  - 🌐 其他地区 (Other) 14 - hx
+  - 🌐 其他地区 (Other) 15 - hx
+  - 🌐 其他地区 (Other) 16 - hx
+  - 🌐 其他地区 (Other) 17 - hx
+  - 🌐 其他地区 (Other) 18 - hx
+  - 🌐 其他地区 (Other) 19 - hx
+  - 🌐 其他地区 (Other) 20 - hx
+  - 🌐 其他地区 (Other) 21 - hx
+  - 🌐 其他地区 (Other) 22 - hx
+  - 🌐 其他地区 (Other) 23 - hx
+  - 🌐 其他地区 (Other) 24 - hx
 rules:
 - MATCH,PROXIES
