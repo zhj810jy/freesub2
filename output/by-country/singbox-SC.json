@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇺 LU 01 (家宽) - hx"
+        "🇸🇨 SC 01 - hx",
+        "🇸🇨 SC 02 - hx"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇺 LU 01 (家宽) - hx"
+        "🇸🇨 SC 01 - hx",
+        "🇸🇨 SC 02 - hx"
       ],
       "url": "https://www.google.com/generate_204"
     },
