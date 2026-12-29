@@ -6,6 +6,15 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - hx
   type: vless
+  server: 81.163.22.114
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
+- name: 🇷🇺 俄罗斯 (Russia) 02 - hx
+  type: vless
   server: 91.215.42.128
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
@@ -18,13 +27,6 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 02 - hx
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 03 - hx
   type: vless
   server: 91.215.42.128
@@ -40,15 +42,20 @@ proxies:
     headers:
       Host: cdn.dobrotogether.fun
 - name: 🇷🇺 俄罗斯 (Russia) 04 - hx
-  type: vless
-  server: 81.163.22.114
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
 - name: 🇷🇺 俄罗斯 (Russia) 05 - hx
+  type: ss
+  server: 185.184.128.1
+  port: 22
+  cipher: chacha20-ietf-poly1305
+  password: YxcLKKJQXxQYojaF
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 06 - hx
   type: vless
   server: 95.129.236.176
   port: 443
@@ -62,7 +69,7 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
-- name: 🇷🇺 俄罗斯 (Russia) 06 - hx
+- name: 🇷🇺 俄罗斯 (Russia) 07 - hx
   type: vmess
   server: 136.176.124.8
   port: 1270
@@ -73,7 +80,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇷🇺 俄罗斯 (Russia) 07 - hx
+- name: 🇷🇺 俄罗斯 (Russia) 08 - hx
   type: ss
   server: 136.176.124.9
   port: 19999
@@ -92,6 +99,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 05 - hx
   - 🇷🇺 俄罗斯 (Russia) 06 - hx
   - 🇷🇺 俄罗斯 (Russia) 07 - hx
+  - 🇷🇺 俄罗斯 (Russia) 08 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -104,5 +112,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 05 - hx
   - 🇷🇺 俄罗斯 (Russia) 06 - hx
   - 🇷🇺 俄罗斯 (Russia) 07 - hx
+  - 🇷🇺 俄罗斯 (Russia) 08 - hx
 rules:
 - MATCH,PROXIES
