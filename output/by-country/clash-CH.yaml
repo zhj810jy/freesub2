@@ -5,183 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇭 CH 01 - hx
-  type: vmess
-  server: 178.83.209.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 178.83.209.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇨🇭 CH 02 - hx
-  type: ss
-  server: 178.83.209.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 03 - hx
-  type: vmess
-  server: 82.153.233.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 04 - hx
-  type: ss
-  server: 82.153.233.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 05 - hx
-  type: vmess
-  server: 178.83.209.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 06 - hx
-  type: vmess
-  server: 178.83.209.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇭 CH 07 - hx
-  type: vmess
-  server: 82.153.233.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇭 CH 08 - hx
-  type: ss
-  server: 149.50.214.5
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 09 - hx
-  type: vmess
-  server: 178.83.209.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 10 - hx
-  type: vmess
-  server: 178.83.209.132
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 11 - hx
-  type: ss
-  server: 82.153.233.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 12 - hx
-  type: ss
-  server: 79.127.184.76
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 13 - hx
-  type: ss
-  server: 178.83.209.126
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 14 - hx
-  type: vmess
-  server: 178.94.213.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.94.213.15
-- name: 🇨🇭 CH 15 - hx
-  type: ss
-  server: 82.153.233.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 16 - hx
-  type: vmess
-  server: 178.83.209.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.83.209.114
-- name: 🇨🇭 CH 17 - hx
-  type: vmess
-  server: 82.153.233.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 18 - hx
-  type: vmess
-  server: 82.153.233.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 19 - hx
-  type: ss
-  server: 82.153.233.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 20 - hx
   type: vmess
   server: 178.83.209.141
   port: 11371
@@ -192,59 +22,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇨🇭 CH 21 - hx
-  type: vmess
-  server: 82.153.233.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 22 - hx
-  type: vmess
-  server: 178.83.209.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.83.209.24
-- name: 🇨🇭 CH 23 - hx
-  type: ss
-  server: 178.83.209.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 24 - hx
-  type: vless
-  server: 31.76.104.19
-  port: 2083
-  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: onecloudstream.com
-  network: ws
-  ws-opts:
-    path: /vless-ws
-    headers:
-      Host: 31.76.104.19
-- name: 🇨🇭 CH 25 - hx
+- name: 🇨🇭 CH 03 - hx
   type: ss
   server: 82.153.233.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 26 - hx
+- name: 🇨🇭 CH 04 - hx
   type: vmess
-  server: 178.83.209.96
+  server: 178.83.209.123
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -252,65 +39,32 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇨🇭 CH 27 - hx
+  servername: xmfhlpy.com
+- name: 🇨🇭 CH 05 - hx
   type: ss
-  server: 208.69.78.133
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
-  udp: true
-- name: 🇨🇭 CH 28 - hx
-  type: ss
-  server: 79.127.184.90
+  server: 82.153.233.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 29 - hx
-  type: vmess
-  server: 82.153.233.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇭 CH 30 - hx
-  type: vmess
-  server: 178.83.209.159
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 31 - hx
-  type: vmess
-  server: 178.94.213.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 32 - hx
+- name: 🇨🇭 CH 06 - hx
   type: ss
-  server: 178.83.209.36
+  server: 82.153.233.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 33 - hx
+- name: 🇨🇭 CH 07 - hx
+  type: ss
+  server: 178.94.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 08 - hx
   type: vmess
-  server: 82.153.233.33
-  port: 11371
+  server: 82.153.233.35
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -318,7 +72,36 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇨🇭 CH 34 - hx
+- name: 🇨🇭 CH 09 - hx
+  type: vmess
+  server: 82.153.233.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 10 - hx
+  type: vmess
+  server: 82.153.233.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 11 - hx
+  type: ss
+  server: 178.83.209.126
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 12 - hx
   type: vmess
   server: 178.83.209.150
   port: 11371
@@ -329,14 +112,105 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇨🇭 CH 35 - hx
+- name: 🇨🇭 CH 13 - hx
+  type: vmess
+  server: 178.83.209.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.83.209.69
+- name: 🇨🇭 CH 14 - hx
+  type: vmess
+  server: 178.83.209.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 15 - hx
+  type: vmess
+  server: 82.153.233.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 16 - hx
   type: ss
-  server: 79.127.184.89
+  server: 82.153.233.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 36 - hx
+- name: 🇨🇭 CH 17 - hx
+  type: vmess
+  server: 82.153.233.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 18 - hx
+  type: vmess
+  server: 178.83.209.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.83.209.78
+- name: 🇨🇭 CH 19 - hx
+  type: ss
+  server: 82.153.233.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 20 - hx
+  type: ss
+  server: 178.94.213.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 21 - hx
+  type: vmess
+  server: 178.83.209.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.83.209.6
+- name: 🇨🇭 CH 22 - hx
+  type: vmess
+  server: 178.83.209.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇭 CH 23 - hx
   type: vmess
   server: 178.83.209.42
   port: 11371
@@ -347,9 +221,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇭 CH 37 - hx
+- name: 🇨🇭 CH 24 - hx
   type: vmess
-  server: 178.83.209.159
+  server: 178.83.209.60
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -357,15 +231,26 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.83.209.159
-- name: 🇨🇭 CH 38 - hx
+  servername: 178.83.209.60
+- name: 🇨🇭 CH 25 - hx
   type: ss
-  server: 178.94.213.18
+  server: 82.153.233.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 39 - hx
+- name: 🇨🇭 CH 26 - hx
+  type: vmess
+  server: 178.83.209.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.83.209.24
+- name: 🇨🇭 CH 27 - hx
   type: vmess
   server: 82.153.233.15
   port: 11371
@@ -375,7 +260,159 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 28 - hx
+  type: ss
+  server: 82.153.233.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 29 - hx
+  type: vmess
+  server: 178.83.209.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 30 - hx
+  type: vmess
+  server: 82.153.233.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.153.233.33
+- name: 🇨🇭 CH 31 - hx
+  type: ss
+  server: 149.50.214.5
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 32 - hx
+  type: vmess
+  server: 82.153.233.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 33 - hx
+  type: ss
+  server: 178.83.209.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 34 - hx
+  type: vmess
+  server: 82.153.233.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 35 - hx
+  type: vmess
+  server: 178.94.213.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
+- name: 🇨🇭 CH 36 - hx
+  type: vmess
+  server: 178.83.209.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 37 - hx
+  type: ss
+  server: 82.153.233.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 38 - hx
+  type: ss
+  server: 178.83.209.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 39 - hx
+  type: ss
+  server: 82.153.233.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 40 - hx
+  type: vmess
+  server: 178.94.213.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.94.213.15
+- name: 🇨🇭 CH 41 - hx
+  type: vmess
+  server: 178.83.209.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇭 CH 42 - hx
+  type: vmess
+  server: 82.153.233.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 43 - hx
+  type: vmess
+  server: 178.83.209.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -420,6 +457,10 @@ proxy-groups:
   - 🇨🇭 CH 37 - hx
   - 🇨🇭 CH 38 - hx
   - 🇨🇭 CH 39 - hx
+  - 🇨🇭 CH 40 - hx
+  - 🇨🇭 CH 41 - hx
+  - 🇨🇭 CH 42 - hx
+  - 🇨🇭 CH 43 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -464,5 +505,9 @@ proxy-groups:
   - 🇨🇭 CH 37 - hx
   - 🇨🇭 CH 38 - hx
   - 🇨🇭 CH 39 - hx
+  - 🇨🇭 CH 40 - hx
+  - 🇨🇭 CH 41 - hx
+  - 🇨🇭 CH 42 - hx
+  - 🇨🇭 CH 43 - hx
 rules:
 - MATCH,PROXIES
