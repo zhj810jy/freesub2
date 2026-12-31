@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇧🇬 BG 01 - hx
   type: vmess
-  server: 82.22.99.15
-  port: 11371
+  server: 82.22.99.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -35,6 +35,17 @@ proxies:
   servername: None
 - name: 🇧🇬 BG 04 - hx
   type: vmess
+  server: 82.22.99.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇬 BG 05 - hx
+  type: vmess
   server: 82.22.99.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -44,20 +55,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇬 BG 05 - hx
-  type: vmess
-  server: 82.22.99.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇧🇬 BG 06 - hx
   type: vmess
-  server: 82.22.99.6
+  server: 82.22.99.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
