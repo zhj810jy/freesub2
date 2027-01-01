@@ -47,6 +47,17 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇪🇪 EE 05 - hx
+  type: vmess
+  server: 158.173.197.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.197.6
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,6 +67,7 @@ proxy-groups:
   - 🇪🇪 EE 02 - hx
   - 🇪🇪 EE 03 - hx
   - 🇪🇪 EE 04 - hx
+  - 🇪🇪 EE 05 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -65,5 +77,6 @@ proxy-groups:
   - 🇪🇪 EE 02 - hx
   - 🇪🇪 EE 03 - hx
   - 🇪🇪 EE 04 - hx
+  - 🇪🇪 EE 05 - hx
 rules:
 - MATCH,PROXIES
