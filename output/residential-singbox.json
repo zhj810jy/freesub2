@@ -6,18 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇺 LU 01 (家宽) - hx",
-        "🇫🇷 法国 (France) 02 (家宽) - hx",
-        "🇺🇸 美国 (United States) 03 (家宽) - hx"
+        "🇫🇷 法国 (France) 01 (家宽) - hx",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - hx",
+        "🇱🇺 LU 03 (家宽) - hx"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇺 LU 01 (家宽) - hx",
-        "🇫🇷 法国 (France) 02 (家宽) - hx",
-        "🇺🇸 美国 (United States) 03 (家宽) - hx"
+        "🇫🇷 法国 (France) 01 (家宽) - hx",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - hx",
+        "🇱🇺 LU 03 (家宽) - hx"
       ],
       "url": "https://www.google.com/generate_204"
     },

@@ -5,18 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇰 SK 01 - hx
-  type: vless
-  server: 196.245.153.111
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
-  servername: 76574ct.nl8.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇸🇰 SK 02 - hx
   type: vmess
   server: 217.79.119.67
   port: 1270
@@ -27,7 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇰 SK 03 - hx
+- name: 🇸🇰 SK 02 - hx
   type: vmess
   server: 178.83.150.8
   port: 1270
@@ -38,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇰 SK 04 - hx
+- name: 🇸🇰 SK 03 - hx
   type: vmess
   server: 178.83.150.6
   port: 11371
@@ -57,7 +45,6 @@ proxy-groups:
   - 🇸🇰 SK 01 - hx
   - 🇸🇰 SK 02 - hx
   - 🇸🇰 SK 03 - hx
-  - 🇸🇰 SK 04 - hx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,6 +53,5 @@ proxy-groups:
   - 🇸🇰 SK 01 - hx
   - 🇸🇰 SK 02 - hx
   - 🇸🇰 SK 03 - hx
-  - 🇸🇰 SK 04 - hx
 rules:
 - MATCH,PROXIES
