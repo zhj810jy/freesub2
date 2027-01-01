@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.86.208.8
 - name: 🇱🇹 LT 02 - hx
   type: vmess
   server: 87.86.208.15
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.86.208.8
+  servername: ''
 - name: 🇱🇹 LT 04 - hx
   type: vmess
   server: 87.86.208.6
